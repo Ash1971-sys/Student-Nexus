@@ -2,7 +2,9 @@
 
 A campus website prototype for prospective students. Browse the image carousel and explore hostel facilities, dining, sports and coding culture.
 
-## Preview locally
+**Key technologies** · HTML, CSS, Tailwind CSS and vanilla JavaScript. Python is optional for local preview.
+
+## How to run
 
 Open [index.html](index.html) in a browser, or run the following command from the repository root with Python 3 installed.
 
