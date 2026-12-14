@@ -1,22 +1,27 @@
 # Student Nexus
 
-A campus website prototype for prospective students. Browse the image carousel and explore hostel facilities, dining, sports and coding culture.
+## Overview
 
-**Key technologies** · HTML, CSS, Tailwind CSS and vanilla JavaScript. Python is optional for local preview.
+Prospective students can explore hostel life, dining, sports and coding activities on one page. A photo carousel lets visitors browse the campus before deciding what to explore in person.
 
-## How to run
+## Tech stack
 
-Open [index.html](index.html) in a browser, or run the following command from the repository root with Python 3 installed.
+HTML, CSS, Tailwind CSS via CDN and vanilla JavaScript. The [carousel script](script.js) handles navigation without a frontend framework.
+
+## Quick start
+
+Open [index.html](index.html) directly or serve it locally with Python 3.
 
 ```sh
+git clone https://github.com/Ash1971-sys/Student-Nexus.git
+cd Student-Nexus
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Visit [localhost on port 8000](http://127.0.0.1:8000/). The page loads Tailwind CSS and some images from external sites, so the full preview needs an internet connection.
+## Preview
 
-## Explore the implementation
+Visit [Student Nexus](http://127.0.0.1:8000/). Use **Next** on the last slide to return to the first. Some images and Tailwind require internet access.
 
-- [Page layout](index.html) contains the campus sections, images and carousel controls.
-- [Carousel script](script.js) tracks the active slide and moves the image strip when a visitor clicks the previous or next button.
+The HTML refers to `styles.css` while the bundled stylesheet is named `style.css`. To preview the local styles, update that link in your local copy of `index.html`.
 
-To check the carousel, advance through the last slide and then go back from the first. Repeat at a narrow browser width to check the layout.
+<!-- Add a screenshot showing the campus carousel and facility cards. -->
