@@ -25,3 +25,7 @@ Visit [Student Nexus](http://127.0.0.1:8000/). Use **Next** on the last slide to
 The HTML refers to `styles.css` while the bundled stylesheet is named `style.css`. To preview the local styles, update that link in your local copy of `index.html`.
 
 <!-- Add a screenshot showing the campus carousel and facility cards. -->
+
+## License
+
+The original HTML, CSS and JavaScript are available under the [MIT License](LICENSE). Photos, logos and third-party resources are excluded from this grant.
